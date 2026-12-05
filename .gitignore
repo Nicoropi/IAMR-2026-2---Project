@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# uv / entorno virtual
+.venv/
+
+# Salidas generadas
+captures/*.png
+calibration/*.json
+markers/*.png
+
+# Enunciado del curso (no versionar)
+EjemplosProyectos.pdf
+
+# Sistema operativo / editor
+.DS_Store
+.vscode/
+.idea/
